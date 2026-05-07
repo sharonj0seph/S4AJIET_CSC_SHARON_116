@@ -1,0 +1,16 @@
+public class Main {
+    public static void main(String[]args) {
+        int power=12;
+        int ninja=6;
+        int temp;
+        System.out.println("before swapping");
+        System.out.println("power=" + power);
+        System.out.println("ninja=" + ninja);
+        temp = power;
+        power = ninja;
+        ninja = temp;
+        System.out.println("after swapping");
+        System.out.println("power=" + power);
+        System.out.println("ninja=" + ninja);
+    }
+}
